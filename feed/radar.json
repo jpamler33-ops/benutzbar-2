@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-11-29T23:10:03.002941Z",
+  "updated_at": "2026-11-30T16:58:05.672201Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-11-29T23:09:56.728492Z",
+        "checked_at": "2026-11-30T16:58:00.375189Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-11-29T23:09:58.444794Z",
+        "checked_at": "2026-11-30T16:58:01.377268Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-11-29T23:09:59.984266Z",
+        "checked_at": "2026-11-30T16:58:02.277910Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-11-29T23:10:01.619524Z",
-        "status": "error",
-        "fetched": 0,
-        "stored": 0,
-        "message": "HTTPError: HTTP Error 415: Unsupported Media Type"
+        "checked_at": "2026-11-30T16:58:03.535168Z",
+        "status": "ok",
+        "fetched": 10,
+        "stored": 1,
+        "message": ""
       }
     }
   ],
@@ -80,8 +80,8 @@
       "title": "MALI RIBAR VENCI",
       "excerpt": "Iz Bibinja kraj Zadra nam se javila Marina Vučković Sikirić, mama osmogodišnjeg Vencija koji pokazuje iznimno veliko strpljenje i zanimanje za sve vezano uz ribolov i kužinavanje. Evo što smo saznali o tome: – Mama, ajde",
       "published_at": "2026-11-21T15:01:44Z",
-      "first_seen": "2026-11-29T14:17:59.231190Z",
-      "last_seen": "2026-11-29T14:17:59.231190Z",
+      "first_seen": "2026-11-30T16:58:05.663576Z",
+      "last_seen": "2026-11-30T16:58:05.663576Z",
       "countries": [],
       "regions": [],
       "fish": [],
