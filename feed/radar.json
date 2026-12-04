@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-03T18:50:30.603546Z",
+  "updated_at": "2026-12-04T14:01:22.994288Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-03T18:50:26.452917Z",
+        "checked_at": "2026-12-04T14:01:18.713290Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-03T18:50:27.419031Z",
+        "checked_at": "2026-12-04T14:01:19.823785Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-03T18:50:28.379624Z",
+        "checked_at": "2026-12-04T14:01:20.706134Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,7 +64,7 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-03T18:50:29.587539Z",
+        "checked_at": "2026-12-04T14:01:21.810220Z",
         "status": "ok",
         "fetched": 10,
         "stored": 1,
@@ -80,8 +80,8 @@
       "title": "MALI RIBAR VENCI",
       "excerpt": "Iz Bibinja kraj Zadra nam se javila Marina Vučković Sikirić, mama osmogodišnjeg Vencija koji pokazuje iznimno veliko strpljenje i zanimanje za sve vezano uz ribolov i kužinavanje. Evo što smo saznali o tome: – Mama, ajde",
       "published_at": "2026-11-21T15:01:44Z",
-      "first_seen": "2026-12-03T18:50:30.595430Z",
-      "last_seen": "2026-12-03T18:50:30.595430Z",
+      "first_seen": "2026-12-04T14:01:22.988687Z",
+      "last_seen": "2026-12-04T14:01:22.988687Z",
       "countries": [],
       "regions": [],
       "fish": [],
