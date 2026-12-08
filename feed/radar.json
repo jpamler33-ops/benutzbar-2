@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-07T17:04:18.164134Z",
+  "updated_at": "2026-12-08T05:41:58.689605Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-07T17:03:54.729205Z",
+        "checked_at": "2026-12-08T05:41:51.576326Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-07T17:03:55.820704Z",
+        "checked_at": "2026-12-08T05:41:53.113511Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-07T17:03:56.697583Z",
+        "checked_at": "2026-12-08T05:41:54.435398Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-07T17:03:57.850507Z",
-        "status": "error",
-        "fetched": 0,
-        "stored": 0,
-        "message": "HTTPError: HTTP Error 525: <none>"
+        "checked_at": "2026-12-08T05:41:56.025406Z",
+        "status": "ok",
+        "fetched": 10,
+        "stored": 1,
+        "message": ""
       }
     }
   ],
@@ -80,8 +80,8 @@
       "title": "MALI RIBAR VENCI",
       "excerpt": "Iz Bibinja kraj Zadra nam se javila Marina Vučković Sikirić, mama osmogodišnjeg Vencija koji pokazuje iznimno veliko strpljenje i zanimanje za sve vezano uz ribolov i kužinavanje. Evo što smo saznali o tome: – Mama, ajde",
       "published_at": "2026-11-21T15:01:44Z",
-      "first_seen": "2026-12-06T23:24:46.663646Z",
-      "last_seen": "2026-12-06T23:24:46.663646Z",
+      "first_seen": "2026-12-08T05:41:58.657538Z",
+      "last_seen": "2026-12-08T05:41:58.657538Z",
       "countries": [],
       "regions": [],
       "fish": [],
