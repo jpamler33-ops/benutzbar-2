@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-12T20:46:47.117587Z",
+  "updated_at": "2026-12-13T19:58:15.661091Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-12T20:46:40.395679Z",
+        "checked_at": "2026-12-13T19:58:07.539409Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-12T20:46:42.037645Z",
+        "checked_at": "2026-12-13T19:58:09.391860Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-12T20:46:43.301622Z",
+        "checked_at": "2026-12-13T19:58:11.108063Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,7 +64,7 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-12T20:46:44.863457Z",
+        "checked_at": "2026-12-13T19:58:12.850554Z",
         "status": "ok",
         "fetched": 10,
         "stored": 0,
