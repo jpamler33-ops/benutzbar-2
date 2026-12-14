@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-13T19:58:15.661091Z",
+  "updated_at": "2026-12-14T22:44:12.760564Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-13T19:58:07.539409Z",
+        "checked_at": "2026-12-14T22:44:06.804144Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-13T19:58:09.391860Z",
+        "checked_at": "2026-12-14T22:44:08.499441Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-13T19:58:11.108063Z",
+        "checked_at": "2026-12-14T22:44:10.007144Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-13T19:58:12.850554Z",
-        "status": "ok",
-        "fetched": 10,
+        "checked_at": "2026-12-14T22:44:11.666408Z",
+        "status": "error",
+        "fetched": 0,
         "stored": 0,
-        "message": ""
+        "message": "HTTPError: HTTP Error 415: Unsupported Media Type"
       }
     }
   ],
