@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-21T23:36:22.978483Z",
+  "updated_at": "2026-12-22T12:44:00.456948Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-21T23:36:10.900984Z",
+        "checked_at": "2026-12-22T12:43:55.881119Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-21T23:36:11.990670Z",
+        "checked_at": "2026-12-22T12:43:56.928825Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-21T23:36:20.633664Z",
+        "checked_at": "2026-12-22T12:43:57.921322Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,15 +64,34 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-21T23:36:21.789929Z",
+        "checked_at": "2026-12-22T12:43:59.222210Z",
         "status": "ok",
         "fetched": 10,
-        "stored": 0,
+        "stored": 1,
         "message": ""
       }
     }
   ],
   "articles": [
+    {
+      "id": "73de4ce084021315b85e210c",
+      "source_id": "naudici_shore",
+      "url": "https://naudici.com/posljednjih-sest-minuta",
+      "title": "POSLJEDNJIH ŠEST MINUTA",
+      "excerpt": "Piše: Dario BABIĆ Toga jutra sam s prijateljem krenuo rano u ribolov u nadi da ćemo uloviti koju lijepu oradu. Kako je vrijeme prolazilo, prijatelj je odustao, ali ja sam imao neki osjećaj da će riba ipak udariti pa sam",
+      "published_at": "2026-12-22T09:51:50Z",
+      "first_seen": "2026-12-22T12:44:00.450053Z",
+      "last_seen": "2026-12-22T12:44:00.450053Z",
+      "countries": [],
+      "regions": [],
+      "fish": [],
+      "themes": [
+        "Uferangeln"
+      ],
+      "publication_season": "Winter",
+      "relevance": 0,
+      "evidence": "Erwähnung im Feed – nicht verifiziert"
+    },
     {
       "id": "4804795044816d0a808538d8",
       "source_id": "naudici_shore",
