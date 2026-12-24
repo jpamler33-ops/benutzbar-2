@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-24T12:31:12.610414Z",
+  "updated_at": "2026-12-24T22:00:01.769416Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T12:31:09.067408Z",
+        "checked_at": "2026-12-24T21:59:55.807615Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,7 +25,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T12:31:10.114822Z",
+        "checked_at": "2026-12-24T21:59:57.064801Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T12:31:11.000628Z",
+        "checked_at": "2026-12-24T21:59:58.231048Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-24T12:31:11.958704Z",
-        "status": "error",
-        "fetched": 0,
-        "stored": 0,
-        "message": "HTTPError: HTTP Error 415: Unsupported Media Type"
+        "checked_at": "2026-12-24T21:59:59.574070Z",
+        "status": "ok",
+        "fetched": 10,
+        "stored": 1,
+        "message": ""
       }
     }
   ],
@@ -80,8 +80,8 @@
       "title": "POSLJEDNJIH ŠEST MINUTA",
       "excerpt": "Piše: Dario BABIĆ Toga jutra sam s prijateljem krenuo rano u ribolov u nadi da ćemo uloviti koju lijepu oradu. Kako je vrijeme prolazilo, prijatelj je odustao, ali ja sam imao neki osjećaj da će riba ipak udariti pa sam",
       "published_at": "2026-12-22T09:51:50Z",
-      "first_seen": "2026-12-23T21:56:53.443060Z",
-      "last_seen": "2026-12-23T21:56:53.443060Z",
+      "first_seen": "2026-12-24T22:00:01.758719Z",
+      "last_seen": "2026-12-24T22:00:01.758719Z",
       "countries": [],
       "regions": [],
       "fish": [],
