@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-24T22:00:01.769416Z",
+  "updated_at": "2026-12-25T12:16:59.817842Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T21:59:55.807615Z",
+        "checked_at": "2026-12-25T12:16:42.413733Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,11 +25,11 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T21:59:57.064801Z",
-        "status": "ok",
-        "fetched": 20,
+        "checked_at": "2026-12-25T12:16:43.671976Z",
+        "status": "error",
+        "fetched": 0,
         "stored": 0,
-        "message": ""
+        "message": "TimeoutError: The read operation timed out"
       }
     },
     {
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-24T21:59:58.231048Z",
+        "checked_at": "2026-12-25T12:16:56.085926Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,7 +64,7 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-24T21:59:59.574070Z",
+        "checked_at": "2026-12-25T12:16:57.442532Z",
         "status": "ok",
         "fetched": 10,
         "stored": 1,
@@ -80,8 +80,8 @@
       "title": "POSLJEDNJIH ŠEST MINUTA",
       "excerpt": "Piše: Dario BABIĆ Toga jutra sam s prijateljem krenuo rano u ribolov u nadi da ćemo uloviti koju lijepu oradu. Kako je vrijeme prolazilo, prijatelj je odustao, ali ja sam imao neki osjećaj da će riba ipak udariti pa sam",
       "published_at": "2026-12-22T09:51:50Z",
-      "first_seen": "2026-12-24T22:00:01.758719Z",
-      "last_seen": "2026-12-24T22:00:01.758719Z",
+      "first_seen": "2026-12-25T12:16:59.810280Z",
+      "last_seen": "2026-12-25T12:16:59.810280Z",
       "countries": [],
       "regions": [],
       "fish": [],
