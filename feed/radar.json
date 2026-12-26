@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-26T11:43:30.634628Z",
+  "updated_at": "2026-12-26T20:56:02.623434Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-26T11:43:24.656357Z",
+        "checked_at": "2026-12-26T20:55:55.184114Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,11 +25,11 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-26T11:43:26.298315Z",
-        "status": "ok",
-        "fetched": 20,
+        "checked_at": "2026-12-26T20:55:56.706257Z",
+        "status": "error",
+        "fetched": 0,
         "stored": 0,
-        "message": ""
+        "message": "HTTPError: HTTP Error 403: Forbidden"
       }
     },
     {
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-26T11:43:27.938692Z",
+        "checked_at": "2026-12-26T20:55:58.032708Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-26T11:43:29.445361Z",
-        "status": "error",
-        "fetched": 0,
-        "stored": 0,
-        "message": "HTTPError: HTTP Error 415: Unsupported Media Type"
+        "checked_at": "2026-12-26T20:55:59.694881Z",
+        "status": "ok",
+        "fetched": 10,
+        "stored": 1,
+        "message": ""
       }
     }
   ],
@@ -80,8 +80,8 @@
       "title": "POSLJEDNJIH ŠEST MINUTA",
       "excerpt": "Piše: Dario BABIĆ Toga jutra sam s prijateljem krenuo rano u ribolov u nadi da ćemo uloviti koju lijepu oradu. Kako je vrijeme prolazilo, prijatelj je odustao, ali ja sam imao neki osjećaj da će riba ipak udariti pa sam",
       "published_at": "2026-12-22T09:51:50Z",
-      "first_seen": "2026-12-25T21:57:49.242369Z",
-      "last_seen": "2026-12-25T21:57:49.242369Z",
+      "first_seen": "2026-12-26T20:56:02.614901Z",
+      "last_seen": "2026-12-26T20:56:02.614901Z",
       "countries": [],
       "regions": [],
       "fish": [],
