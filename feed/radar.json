@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-25T21:57:49.252335Z",
+  "updated_at": "2026-12-26T11:43:30.634628Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-25T21:57:44.478266Z",
+        "checked_at": "2026-12-26T11:43:24.656357Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,11 +25,11 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-25T21:57:45.551428Z",
-        "status": "error",
-        "fetched": 0,
+        "checked_at": "2026-12-26T11:43:26.298315Z",
+        "status": "ok",
+        "fetched": 20,
         "stored": 0,
-        "message": "HTTPError: HTTP Error 502: Bad Gateway"
+        "message": ""
       }
     },
     {
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-25T21:57:46.951052Z",
+        "checked_at": "2026-12-26T11:43:27.938692Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,11 +64,11 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-25T21:57:48.077858Z",
-        "status": "ok",
-        "fetched": 10,
-        "stored": 1,
-        "message": ""
+        "checked_at": "2026-12-26T11:43:29.445361Z",
+        "status": "error",
+        "fetched": 0,
+        "stored": 0,
+        "message": "HTTPError: HTTP Error 415: Unsupported Media Type"
       }
     }
   ],
