@@ -1,6 +1,6 @@
 {
   "discarded_old_entries": 0,
-  "updated_at": "2026-12-31T13:10:07.923243Z",
+  "updated_at": "2026-12-31T22:40:46.979380Z",
   "sources": [
     {
       "id": "barsch_alarm",
@@ -10,7 +10,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-31T13:10:00.656465Z",
+        "checked_at": "2026-12-31T22:40:42.505986Z",
         "status": "ok",
         "fetched": 20,
         "stored": 0,
@@ -25,9 +25,9 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-31T13:10:02.408384Z",
+        "checked_at": "2026-12-31T22:40:43.711281Z",
         "status": "ok",
-        "fetched": 19,
+        "fetched": 20,
         "stored": 0,
         "message": ""
       }
@@ -40,7 +40,7 @@
       "kind": "forum",
       "scope": "",
       "last_check": {
-        "checked_at": "2026-12-31T13:10:03.845665Z",
+        "checked_at": "2026-12-31T22:40:44.732335Z",
         "status": "ok",
         "fetched": 30,
         "stored": 0,
@@ -64,7 +64,7 @@
       "kind": "editorial",
       "scope": "Adria-Artikel – ohne bestätigten Regionsbezug keine Ortszuordnung",
       "last_check": {
-        "checked_at": "2026-12-31T13:10:05.510081Z",
+        "checked_at": "2026-12-31T22:40:45.896834Z",
         "status": "ok",
         "fetched": 10,
         "stored": 1,
@@ -80,8 +80,8 @@
       "title": "POSLJEDNJIH ŠEST MINUTA",
       "excerpt": "Piše: Dario BABIĆ Toga jutra sam s prijateljem krenuo rano u ribolov u nadi da ćemo uloviti koju lijepu oradu. Kako je vrijeme prolazilo, prijatelj je odustao, ali ja sam imao neki osjećaj da će riba ipak udariti pa sam",
       "published_at": "2026-12-22T09:51:50Z",
-      "first_seen": "2026-12-31T13:10:07.913630Z",
-      "last_seen": "2026-12-31T13:10:07.913630Z",
+      "first_seen": "2026-12-31T22:40:46.968809Z",
+      "last_seen": "2026-12-31T22:40:46.968809Z",
       "countries": [],
       "regions": [],
       "fish": [],
